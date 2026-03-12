@@ -8,6 +8,7 @@
 <!-- Social Badges -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dhanush-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dhanush)
 [![GitHub](https://img.shields.io/badge/GitHub-dhanushm1525-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dhanushm1525)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Dhanush__m-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Dhanush__m)
 [![Gmail](https://img.shields.io/badge/Gmail-dhanuxhm2002@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dhanuxhm2002@gmail.com)
 
 </div>
@@ -105,6 +106,16 @@ I'm a self-taught full-stack developer passionate about building **scalable, eff
 [![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dhanushm1525&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/dhanushm1525)
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=dhanushm1525&theme=tokyonight&hide_border=true)](https://github.com/dhanushm1525)
+
+</div>
+
+---
+
+## 🧩 LeetCode Stats
+
+<div align="center">
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/Dhanush__m?theme=dark&font=Fira+Code&ext=heatmap)](https://leetcode.com/u/Dhanush__m)
 
 </div>
 
